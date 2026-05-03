@@ -8,13 +8,13 @@ This section contains the complete reference for the **Baykul price calculation 
 
 | Page | What it covers |
 |------|----------------|
-| [[Global Configuration|Global-Configuration]] | `PriceConfig` entity — markup %, system currency, delivery currency, rounding |
-| [[Delivery Rules & Fallback|Delivery-Rules-and-Fallback-Model]] | `DeliveryCostConfig` — global vs. per-user rules, Fallback Model |
-| [[Markup & Rounding|Markup-and-Rounding]] | Markup percentage (global/personal fallback) and price rounding |
-| [[Price Calculation Algorithm|Price-Calculation-Algorithm]] | Step-by-step calculation algorithm with flowchart |
-| [[REST API Reference|REST-API-Reference]] | All REST endpoints for price config & delivery rule management |
-| [[Worked Examples|Worked-Examples]] | Six fully worked calculation examples |
-| [[Database Schema|Database-Schema]] | DB tables, columns, constraints, indexes, migration history |
+| [Global Configuration](Global-Configuration) | `PriceConfig` entity — markup %, system currency, delivery currency, rounding |
+| [Delivery Rules & Fallback](Delivery-Rules-and-Fallback-Model) | `DeliveryCostConfig` — global vs. per-user rules, Fallback Model |
+| [Markup & Rounding](Markup-and-Rounding) | Markup percentage (global/personal fallback) and price rounding |
+| [Price Calculation Algorithm](Price-Calculation-Algorithm) | Step-by-step calculation algorithm with flowchart |
+| [REST API Reference](REST-API-Reference) | All REST endpoints for price config & delivery rule management |
+| [Worked Examples](Worked-Examples) | Six fully worked calculation examples |
+| [Database Schema](Database-Schema) | DB tables, columns, constraints, indexes, migration history |
 
 ---
 
